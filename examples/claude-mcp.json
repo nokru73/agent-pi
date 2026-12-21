@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "agent-pi": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["/absolute/path/to/agent-pi/dist/index.js"],
+      "timeout": 600000,
+      "env": {
+        "AGENT_PI_WORKSPACE_ROOT": ".",
+        "AGENT_PI_PI_BIN": "/absolute/path/to/pi",
+        "AGENT_PI_SHELL_MODE": "workspace",
+        "AGENT_PI_SANDBOX": "auto",
+        "AGENT_PI_LOG_LEVEL": "info"
+      }
+    }
+  }
+}
